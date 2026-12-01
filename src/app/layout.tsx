@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import Providers from "../providers/Providers";
 import { SITE_URL } from "../lib/site";
+import ComingSoonPage from "./(marketing)/coming-soon/page";
 
 const figtree = localFont({
   src: [{ path: "./fonts/figtree-latin-wght-normal.woff2", weight: "300 900", style: "normal" }],
@@ -44,8 +45,11 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${fraunces.variable} ${figtree.variable} h-full antialiased`}>
-      <body className="min-h-full" suppressHydrationWarning>
+      {/* <body className="min-h-full" suppressHydrationWarning>
         <Providers>{children}</Providers>
+      </body> */}
+      <body className="min-h-full" suppressHydrationWarning>
+        <ComingSoonPage />
       </body>
     </html>
   );
